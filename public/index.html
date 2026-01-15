@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>RestoNearMe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>RestoNearMe</h1>
+    <p>Trouve les meilleurs restaurants près de toi</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <button id="locateBtn">Utiliser ma position</button>
+      <label>
+        Distance max (km) :
+        <input type="number" id="maxDistance" value="5" min="1" max="50" />
+      </label>
+    </section>
+
+    <section id="status"></section>
+
+    <section id="results"></section>
+  </main>
+
+  <footer>
+    <p>Le meilleur restaurant proche de toi</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Bistro du Port",
+    "lat": 44.841225,
+    "lng": -0.566761,
+    "rating": 4.7,
+    "type": "Français",
+    "price": "€€"
+  },
+  {
+    "id": 2,
+    "name": "Pasta Nova",
+    "lat": 44.837789,
+    "lng": -0.57918,
+    "rating": 4.5,
+    "type": "Italien",
+    "price": "€€"
+  },
+  {
+    "id": 3,
+    "name": "Sushi Garden",
+    "lat": 44.836,
+    "lng": -0.57,
+    "rating": 4.6,
+    "type": "Japonais",
+    "price": "€€€"
+  }
+]
